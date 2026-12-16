@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "RicksterKJV.aternos.me:44848",
+    "port": 44848 ,
     "version": "",
     "try-creative": false
   },
